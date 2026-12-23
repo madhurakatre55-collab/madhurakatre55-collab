@@ -74,10 +74,10 @@ I am a B.Tech Artificial Intelligence and Data Science undergraduate based in Pu
 - Improving code quality, features, and existing development workflows
 
 ### 🎨 Kotlin User Group Pune
-**Social Media Core Team Member · Nov 2026 – Present**
+**Acting Lead · Nov 2026 – Present**
 
-- Supporting community communication and social media initiatives
-- Contributing to community engagement and event-focused content
+- Leading community coordination and supporting the group’s activities
+- Collaborating with community members and organizing initiatives
 
 ---
 
